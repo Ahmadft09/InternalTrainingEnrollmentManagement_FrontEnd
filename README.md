@@ -104,12 +104,12 @@ All requests target `VITE_API_BASE_URL` with `Authorization: Bearer <JWT_TOKEN>`
 
 ---
 
-## Database Schema Overview
+## Database Collections Overview
 
-Persisted in PostgreSQL by the backend API across three normalized tables:
-- `users`: `id`, `name`, `email`, `password_hash`, `role` (`EMPLOYEE` | `TRAINER`), `department`, `created_at`, `updated_at`
-- `trainings`: `id`, `title`, `description`, `category`, `location`, `start_date`, `end_date`, `seat_limit`, `status` (`OPEN` | `CLOSED`), `trainer_id`, `created_at`, `updated_at`
-- `enrollments`: `id`, `training_id`, `employee_id`, `status` (`ENROLLED` | `COMPLETED` | `CANCELLED`), `notes`, `enrolled_at`, `updated_at` (with partial unique index on active enrollments)
+Persisted in MongoDB Atlas by the backend API across three collections:
+- `users`: `_id`, `name`, `email`, `passwordHash`, `role` (`EMPLOYEE` | `TRAINER`), `department`, `createdAt`, `updatedAt`
+- `trainings`: `_id`, `title`, `description`, `category`, `location`, `startDate`, `endDate`, `seatLimit`, `enrolledCount`, `status` (`OPEN` | `CLOSED`), `trainerId`, `createdAt`, `updatedAt`
+- `enrollments`: `_id`, `trainingId`, `employeeId`, `status` (`ENROLLED` | `COMPLETED` | `CANCELLED`), `notes`, `enrolledAt`, `updatedAt` (with partial unique index on active enrollments)
 
 ---
 
