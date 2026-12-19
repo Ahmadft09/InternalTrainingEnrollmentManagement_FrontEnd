@@ -1,6 +1,6 @@
 # Internal Training Enrollment Management System — Frontend (FSD-32)
 
-> **Live Application URL**: _Pending deployment (will be updated immediately after deployment)_
+> **Live Application URL**: internaltrainingenrollmentmanagemen.vercel.app
 
 A responsive React + TypeScript web application for the **Internal Training Enrollment Management System**, providing role-based portals for **Employees** and **Trainers** with real-time seat availability tracking, enrollment status management, and JWT authentication.
 
@@ -8,8 +8,8 @@ A responsive React + TypeScript web application for the **Internal Training Enro
 
 ## Live Deployment Links
 
-- **Live Frontend URL**: _Pending deployment_
-- **Live Backend API URL**: _Pending deployment_
+- **Live Frontend URL**: internaltrainingenrollmentmanagemen.vercel.app
+- **Live Backend API URL**: https://internaltrainingenrollmentmanagement-api-eevo.onrender.com
 - **Backend GitHub Repository**: https://github.com/Ahmadft09/InternalTrainingEnrollmentManagement_API
 
 ---
